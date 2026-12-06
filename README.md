@@ -7,9 +7,9 @@ I build learning and personal projects around REST APIs, relational databases, a
 ## Featured projects
 
 - [Financial Flow Information System](https://github.com/LeftSlipperr/Information-System) — .NET solution with domain, application, and data layers for financial and operational records.
-- [Car Listings API](https://github.com/LeftSlipperr/TestCase) — ASP.NET Core API with CRUD operations and PostgreSQL persistence.
+- [Car Listings API](https://github.com/LeftSlipperr/car-listings-api) — ASP.NET Core API with CRUD operations and PostgreSQL persistence.
 - [Banking System](https://github.com/LeftSlipperr/.net-course-2024-Zakordonets) — ASP.NET Core, EF Core, PostgreSQL, and service/data layers; includes automated tests.
-- [Telegram Car Bot and API](https://github.com/LeftSlipperr/TelegramBotAuto) — Telegram bot and car/person API code. Work in progress; database wiring and startup configuration need completion.
+- [Telegram Car Bot and API](https://github.com/LeftSlipperr/TelegramBotAuto) — work in progress; database wiring and startup configuration remain incomplete.
 - [Sea Battle](https://github.com/LeftSlipperr/SeaWars) — C# Windows Forms game with a computer opponent.
 - [Syntax Analyzer](https://github.com/LeftSlipperr/Analyzer) — C# console project that validates arithmetic expression syntax and reports lexemes.
 
